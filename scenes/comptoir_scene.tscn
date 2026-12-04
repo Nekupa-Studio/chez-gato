@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://b8iwwiahbtr0r"]
+
+[ext_resource type="Texture2D" uid="uid://56l2m2xgh8w1" path="res://imports/rue.png" id="1_50erv"]
+[ext_resource type="Texture2D" uid="uid://yin7lqmbbkcb" path="res://imports/coal_chat.png" id="2_f2vn3"]
+[ext_resource type="Texture2D" uid="uid://ce0rqitlgka5h" path="res://imports/comptoir.png" id="2_krk4l"]
+[ext_resource type="Texture2D" uid="uid://dcr8ek8daniwm" path="res://imports/serveuse.png" id="4_4knse"]
+[ext_resource type="Shader" uid="uid://b47u24xogkjua" path="res://shaders/open_overlay.gdshader" id="5_4knse"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_dvnlm"]
+shader = ExtResource("5_4knse")
+shader_parameter/bg_color = Color(0.9965194, 0.5374581, 7.70092e-07, 1)
+shader_parameter/fg_color = Color(0, 0, 0, 1)
+
+[node name="comptoir_scene" type="Node2D" unique_id=1750468017]
+
+[node name="street" type="Sprite2D" parent="." unique_id=1595184127]
+texture = ExtResource("1_50erv")
+centered = false
+
+[node name="client" type="Sprite2D" parent="." unique_id=1954880897]
+position = Vector2(1149, 730)
+scale = Vector2(1.6, 1.6)
+texture = ExtResource("2_f2vn3")
+
+[node name="comptoir" type="Sprite2D" parent="." unique_id=812041776]
+texture = ExtResource("2_krk4l")
+centered = false
+
+[node name="serveuse" type="Sprite2D" parent="." unique_id=2058141566]
+position = Vector2(531, 786)
+scale = Vector2(2, 2)
+texture = ExtResource("4_4knse")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1898133436]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1086193795]
+material = SubResource("ShaderMaterial_dvnlm")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)

@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://bjsu8o3qhuo7i"]
+
+[ext_resource type="Texture2D" uid="uid://cu11naxkoj03m" path="res://imports/cook.png" id="1_vgb0g"]
+[ext_resource type="PackedScene" uid="uid://dfc4kp8hi44gf" path="res://assets/fish.tscn" id="2_gqtp4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gqtp4"]
+size = Vector2(814, 348)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0ejgb"]
+size = Vector2(165, 150)
+
+[node name="cook_scene" type="Node2D" unique_id=1246626967]
+
+[node name="background" type="Sprite2D" parent="." unique_id=2031014527]
+texture = ExtResource("1_vgb0g")
+centered = false
+
+[node name="cook_area" type="Area2D" parent="." unique_id=1969755556 groups=["cook_plate"]]
+
+[node name="cook_area_shape" type="CollisionShape2D" parent="cook_area" unique_id=1992718357]
+position = Vector2(946, 537)
+shape = SubResource("RectangleShape2D_gqtp4")
+
+[node name="trash_area" type="Area2D" parent="." unique_id=349286861]
+
+[node name="trash_area_shape" type="CollisionShape2D" parent="trash_area" unique_id=452025153]
+position = Vector2(87.5, 80)
+shape = SubResource("RectangleShape2D_0ejgb")
+
+[node name="fish" parent="." unique_id=1503270879 instance=ExtResource("2_gqtp4")]
+position = Vector2(182.00006, 594)
+scale = Vector2(0.8, 0.8)

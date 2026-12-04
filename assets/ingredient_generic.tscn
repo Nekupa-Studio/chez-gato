@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://d0cu7q1gyffj2"]
+
+[ext_resource type="Script" uid="uid://bf1uo2t063wgu" path="res://scripts/ingredient.gd" id="1_3ssuq"]
+
+[sub_resource type="Gradient" id="Gradient_3ssuq"]
+offsets = PackedFloat32Array(0, 0.46007603, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0.60136825, 0.03974789, 0.109457545, 1, 0, 0, 0, 1)
+
+[node name="ingredient" type="Sprite2D" unique_id=1200506264]
+script = ExtResource("1_3ssuq")
+cook_color = SubResource("Gradient_3ssuq")

@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dr6g3fwcp1lrm"]
+
+[ext_resource type="Texture2D" uid="uid://d10ctomilirr7" path="res://imports/packscene.png" id="1_5kcpx"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wi8vh"]
+size = Vector2(1365.5, 832)
+
+[node name="pack_scene" type="Node2D" unique_id=480854466]
+
+[node name="background" type="Sprite2D" parent="." unique_id=480832986]
+texture = ExtResource("1_5kcpx")
+centered = false
+
+[node name="pack_area" type="Area2D" parent="." unique_id=1383905630]
+
+[node name="pack_area_shape" type="CollisionShape2D" parent="pack_area" unique_id=30747257]
+position = Vector2(959.25, 548)
+shape = SubResource("RectangleShape2D_wi8vh")

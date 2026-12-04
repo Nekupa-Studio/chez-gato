@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://dfc4kp8hi44gf"]
+
+[ext_resource type="Texture2D" uid="uid://4oi24yd7cpdy" path="res://imports/fishwhole.png" id="1_4gruj"]
+[ext_resource type="Script" uid="uid://bf1uo2t063wgu" path="res://scripts/ingredient.gd" id="2_4vbpc"]
+[ext_resource type="PackedScene" uid="uid://uy3p1owmlgk7" path="res://assets/cook_particles.tscn" id="3_4vbpc"]
+
+[sub_resource type="Gradient" id="Gradient_4vbpc"]
+offsets = PackedFloat32Array(0, 0.46007603, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0.60136825, 0.03974789, 0.109457545, 1, 0, 0, 0, 1)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wheof"]
+size = Vector2(284, 239)
+
+[node name="fish" type="Sprite2D" unique_id=1503270879 node_paths=PackedStringArray("area", "cook_particles")]
+texture = ExtResource("1_4gruj")
+script = ExtResource("2_4vbpc")
+area = NodePath("hover_area")
+cook_particles = NodePath("cook_particles")
+cook_color = SubResource("Gradient_4vbpc")
+metadata/_custom_type_script = "uid://bf1uo2t063wgu"
+
+[node name="hover_area" type="Area2D" parent="." unique_id=1468251820]
+
+[node name="hover_area_shape" type="CollisionShape2D" parent="hover_area" unique_id=1548196023]
+position = Vector2(8, 27.5)
+shape = SubResource("RectangleShape2D_wheof")
+
+[node name="cook_particles" parent="." unique_id=210921531 instance=ExtResource("3_4vbpc")]
+texture_filter = 1
+amount = 24
