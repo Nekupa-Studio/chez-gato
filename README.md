@@ -1,2 +1,3 @@
 # chez-gato
-Garbaj Jam game we never finished.
+
+Projet pour la Garbaj Jam qu'on a jamais fini.
